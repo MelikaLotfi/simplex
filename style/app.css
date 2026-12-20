@@ -1,7 +1,16 @@
 :root {
-    --text-color: #333333;
-    --app-bg-color: #fff;
-    --section-bg-color: #fff;
+    --text-color: #1f2937;
+    --text-muted: #6b7280;
+    --app-bg-color: #f5f3ff;
+    --section-bg-color: #ffffff;
+    --primary: #6d28d9;
+    --primary-dark: #5b21b6;
+    --header-bg: #312e81;
+    --border-color: #ddd6fe;
+    --highlight: #ede9fe;
+    --success-bg: #dcfce7;
+    --success-text: #166534;
+    --danger: #dc2626;
 }
 
 /*
