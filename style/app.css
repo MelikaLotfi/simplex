@@ -1,3 +1,8 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
 :root {
     --text-color: #1f2937;
     --text-muted: #6b7280;
@@ -11,6 +16,7 @@
     --success-bg: #dcfce7;
     --success-text: #166534;
     --danger: #dc2626;
+    --btn: #a1a1a1;
 }
 
 /*
@@ -26,6 +32,13 @@ ul {
     list-style-type: none;
     padding-left: 0;
     margin: 0;
+}
+
+.btn {
+    background: none;
+    border: 0;
+    cursor: pointer;
+    outline: none;
 }
 /*
 
@@ -51,12 +64,11 @@ html {
 }
 
 body {
-    font-family: "Inter" sans-serif;
-    font-size: 1.6rem;
+    font-family: "Inter", sans-serif;
+    font-size: 1.8rem;
     line-height: 1.5;
     color: var(--text-color);
     background-color: var(--app-bg-color);
-    padding-top: 12rem;
 }
 
 
@@ -65,3 +77,73 @@ body {
  - Header -
 
 */
+
+.header {
+    padding-top: 2rem;
+}
+
+.head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--text-muted);
+    padding: 1rem 2rem;
+    border-radius: 2rem;
+}
+
+.head__brand {
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.head__svg {
+    width: 6rem;
+    height: 6rem;
+}
+
+.head__text {
+
+}
+
+.head__title {
+    margin: 0;
+}
+
+.head__caption {
+
+}
+
+.head__buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    background-color: var(--btn);
+    width: 11rem;
+    height: 5rem;
+    padding: 1.8rem;
+    border-radius: 2rem;
+}
+
+.head__theme {
+    width: 4rem;
+    height: 4rem;
+}
+
+.theme-light {
+
+}
+
+.light-svg {
+
+}
+
+.theme-dark {
+
+}
+
+.dark-svg {
+
+}
