@@ -1,15 +1,75 @@
 @media screen and (max-width: 1200px) {
-
+    .head__title{
+        font-size: 3rem;
+    }
 }
 
 @media screen and (max-width: 992px) {
-    
+    .head__svg {
+        width: 5rem;
+        height: 5rem;
+    }
+
+    .head__caption{
+        font-size: 1.6rem;
+        max-width: 40rem;
+    }
+
+    .head__buttons{
+        width: 10rem;
+        height: 5rem;
+    }
+
 }
 
 @media screen and (max-width: 768px) {
-    
+    .head__title{
+        font-size: 2.5rem;
+    }
+
+    .head__buttons{
+        width: 5rem;
+        height: 8rem;
+        flex-direction: column;
+    }
+
+    .head__theme {
+        width: 2.4rem;
+        height: 2.4rem;
+    }
+
+    .head__caption {
+        display: none;
+    }
+
+    .head__caption-two {
+        display: block;
+    }
 }
 
 @media screen and (max-width: 576px) {
+    .head{
+        padding: 1rem 1rem;
+    }
 
+    .head__buttons{
+        width: 4rem;
+    }
+
+    .head__theme {
+        width: 2.4rem;
+        height: 2.4rem;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .head__caption-two {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .head__title{
+        font-size: 2.2rem;
+    }
 }
