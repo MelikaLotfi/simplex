@@ -7,7 +7,6 @@
     --text-color: #1f2937;
     --text-muted: #6b7280;
     --app-bg-color: #f5f3ff;
-    --section-bg-color: #ffffff;
     --primary: #6d28d9;
     --primary-dark: #5b21b6;
     --header-bg: #312e81;
@@ -17,6 +16,8 @@
     --success-text: #166534;
     --danger: #dc2626;
     --btn: #a1a1a1;
+    --body: rgb(160, 97, 160);
+    --section-bg-color: #ffffff;
 }
 
 /*
@@ -40,6 +41,26 @@ ul {
     cursor: pointer;
     outline: none;
 }
+
+.input {
+    border: .3rem solid red;
+    outline: none;
+    width: 8rem;
+    height: 4rem;
+    background-color: rgb(138, 90, 90);
+    text-align: center;
+    border-radius: 1rem;
+}
+
+input[type="number"] {
+    appearance: textfield;
+}
+
+input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
 /*
 
 -- Components
@@ -72,7 +93,7 @@ body {
     font-size: 1.8rem;
     line-height: 1.5;
     color: var(--text-color);
-    background-color: var(--app-bg-color);
+    background-color: var(--body);
 }
 
 
@@ -152,3 +173,115 @@ body {
 .dark-svg {
 
 }
+
+
+/* 
+
+=========
+  Main
+=========
+
+*/
+
+
+.main{
+    margin-top: 5rem;
+}
+
+
+/* 
+
+problem input
+
+*/
+
+
+.problem-input{
+    background-color: var(--app-bg-color);
+    padding: 2rem 3rem;
+    border-radius: 2rem;
+}
+
+.problem {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.setting-svg{
+    width: 3rem;
+    height: 3rem;
+}
+
+.problem-title{
+
+}
+
+
+/* 
+
+objective function
+
+*/
+
+
+.objective-function{
+
+}
+
+.objective-func {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding-left: .4rem;
+    background-color: var(--body);
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+    min-height: 4rem;
+}
+
+.objective-func__index{
+    border-radius: 100%;
+    background-color: rgb(167, 127, 127);
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.objective-func__title{
+
+}
+
+.objective{
+    background-color: var(--section-bg-color);
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    padding-left: .4rem;
+    gap: 4rem;
+    min-height: 8rem;
+
+}
+
+.objective__max{
+
+}
+
+.objective__term{
+
+}
+
+.objective__input{
+    
+}
+
+.objective__var{
+
+}
+
+.dd-variable__btn{
+
+}
+

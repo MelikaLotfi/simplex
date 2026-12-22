@@ -44,28 +44,32 @@
     <main class="main">
         <div class="container">
             <div class="problem-input">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="setting-svg">
-                  <path fill-rule="evenodd" d="M11.078 2.25c-.917 0-1.699.663-1.85 1.567L9.05 4.889c-.02.12-.115.26-.297.348a7.493 7.493 0 0 0-.986.57c-.166.115-.334.126-.45.083L6.3 5.508a1.875 1.875 0 0 0-2.282.819l-.922 1.597a1.875 1.875 0 0 0 .432 2.385l.84.692c.095.078.17.229.154.43a7.598 7.598 0 0 0 0 1.139c.015.2-.059.352-.153.43l-.841.692a1.875 1.875 0 0 0-.432 2.385l.922 1.597a1.875 1.875 0 0 0 2.282.818l1.019-.382c.115-.043.283-.031.45.082.312.214.641.405.985.57.182.088.277.228.297.35l.178 1.071c.151.904.933 1.567 1.85 1.567h1.844c.916 0 1.699-.663 1.85-1.567l.178-1.072c.02-.12.114-.26.297-.349.344-.165.673-.356.985-.57.167-.114.335-.125.45-.082l1.02.382a1.875 1.875 0 0 0 2.28-.819l.923-1.597a1.875 1.875 0 0 0-.432-2.385l-.84-.692c-.095-.078-.17-.229-.154-.43a7.614 7.614 0 0 0 0-1.139c-.016-.2.059-.352.153-.43l.84-.692c.708-.582.891-1.59.433-2.385l-.922-1.597a1.875 1.875 0 0 0-2.282-.818l-1.02.382c-.114.043-.282.031-.449-.083a7.49 7.49 0 0 0-.985-.57c-.183-.087-.277-.227-.297-.348l-.179-1.072a1.875 1.875 0 0 0-1.85-1.567h-1.843ZM12 15.75a3.75 3.75 0 1 0 0-7.5 3.75 3.75 0 0 0 0 7.5Z" clip-rule="evenodd" />
-                </svg>
-                <h2 class="problem-title">Problem Input</h2>
+                <div class="problem">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="setting-svg">
+                       <path fill-rule="evenodd" d="M11.078 2.25c-.917 0-1.699.663-1.85 1.567L9.05 4.889c-.02.12-.115.26-.297.348a7.493 7.493 0 0 0-.986.57c-.166.115-.334.126-.45.083L6.3 5.508a1.875 1.875 0 0 0-2.282.819l-.922 1.597a1.875 1.875 0 0 0 .432 2.385l.84.692c.095.078.17.229.154.43a7.598 7.598 0 0 0 0 1.139c.015.2-.059.352-.153.43l-.841.692a1.875 1.875 0 0 0-.432 2.385l.922 1.597a1.875 1.875 0 0 0 2.282.818l1.019-.382c.115-.043.283-.031.45.082.312.214.641.405.985.57.182.088.277.228.297.35l.178 1.071c.151.904.933 1.567 1.85 1.567h1.844c.916 0 1.699-.663 1.85-1.567l.178-1.072c.02-.12.114-.26.297-.349.344-.165.673-.356.985-.57.167-.114.335-.125.45-.082l1.02.382a1.875 1.875 0 0 0 2.28-.819l.923-1.597a1.875 1.875 0 0 0-.432-2.385l-.84-.692c-.095-.078-.17-.229-.154-.43a7.614 7.614 0 0 0 0-1.139c-.016-.2.059-.352.153-.43l.84-.692c.708-.582.891-1.59.433-2.385l-.922-1.597a1.875 1.875 0 0 0-2.282-.818l-1.02.382c-.114.043-.282.031-.449-.083a7.49 7.49 0 0 0-.985-.57c-.183-.087-.277-.227-.297-.348l-.179-1.072a1.875 1.875 0 0 0-1.85-1.567h-1.843ZM12 15.75a3.75 3.75 0 1 0 0-7.5 3.75 3.75 0 0 0 0 7.5Z" clip-rule="evenodd" />
+                    </svg>
+                    <h2 class="problem-title">Problem Input</h2>
+                </div>
                 <div class="objective-function">
-                    <span class="objective-function__index">1</span>
-                    <h3 class="objective-function__title">Objective Function</h3>
+                    <div class="objective-func">
+                        <span class="objective-func__index">1</span>
+                        <h3 class="objective-func__title">Objective Function</h3>
+                    </div>
                     <div class="objective">
-                        <p class="objective__max">Max Z =</p>
+                        <p class="objective__max"><b>Max Z =</b></p>
 
                         <label class="objective__term">
-                            <input type="number" class="objective__input" step="any" value="3">
+                            <input type="number" class="objective__input input" step="any" value="3">
                             <span class="objective__var">X <sub>1</sub> +</span>
                         </label>
 
                         <label class="objective__term">
-                            <input type="number" class="objective__input" step="any" value="5">
+                            <input type="number" class="objective__input input" step="any" value="5">
                             <span class="objective__var">X <sub>2</sub> +</span>
                         </label>
 
                         <label class="objective__term">
-                            <input type="number" class="objective__input" step="any" value="2">
+                            <input type="number" class="objective__input input" step="any" value="2">
                             <span class="objective__var">X <sub>3</sub></span>
                         </label>
 
@@ -82,22 +86,22 @@
                             <span class="constraint-row__index">1</span>
 
                             <label class="constraint-row__term">
-                               <input type="number" class="constraint-row__input" step="any" value="1">
+                               <input type="number" class="constraint-row__input input" step="any" value="1">
                                 <span class="constraint-row__var">X <sub>1</sub> +</span>
                             </label>
 
                             <label class="constraint-row__term">
-                               <input type="number" class="constraint-row__input" step="any" value="1">
+                               <input type="number" class="constraint-row__input input" step="any" value="1">
                                 <span class="constraint-row__var">X <sub>2</sub> +</span>
                             </label>
 
                             <label class="constraint-row__term">
-                               <input type="number" class="constraint-row__input" step="any" value="0">
+                               <input type="number" class="constraint-row__input input" step="any" value="0">
                                 <span class="constraint-row__var">X <sub>3</sub></span>
                             </label>
 
                             <span class="constraint-row__sign">&le;</span>
-                            <input type="number" class="constraint-row__rhs" step="any" value="4">
+                            <input type="number" class="constraint-row__rhs input" step="any" value="4">
 
                             <button class="constraint-row__delete" type="button">
                                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="constraint-row__delete-svg">
@@ -110,22 +114,22 @@
                             <span class="constraint-row__index">2</span>
 
                             <label class="constraint-row__term">
-                               <input type="number" class="constraint-row__input" step="any" value="0">
+                               <input type="number" class="constraint-row__input input" step="any" value="0">
                                 <span class="constraint-row__var">X <sub>1</sub> +</span>
                             </label>
 
                             <label class="constraint-row__term">
-                               <input type="number" class="constraint-row__input" step="any" value="2">
+                               <input type="number" class="constraint-row__input input" step="any" value="2">
                                 <span class="constraint-row__var">X <sub>2</sub> +</span>
                             </label>
 
                             <label class="constraint-row__term">
-                               <input type="number" class="constraint-row__input" step="any" value="1">
+                               <input type="number" class="constraint-row__input input" step="any" value="1">
                                 <span class="constraint-row__var">X <sub>3</sub></span>
                             </label>
 
                             <span class="constraint-row__sign">&le;</span>
-                            <input type="number" class="constraint-row__rhs" step="any" value="12">
+                            <input type="number" class="constraint-row__rhs input" step="any" value="12">
 
                             <button class="constraint-row__delete" type="button">
                                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="constraint-row__delete-svg">
@@ -138,22 +142,22 @@
                             <span class="constraint-row__index">3</span>
 
                             <label class="constraint-row__term">
-                               <input type="number" class="constraint-row__input" step="any" value="3">
+                               <input type="number" class="constraint-row__input input" step="any" value="3">
                                 <span class="constraint-row__var">X <sub>1</sub> +</span>
                             </label>
 
                             <label class="constraint-row__term">
-                               <input type="number" class="constraint-row__input" step="any" value="2">
+                               <input type="number" class="constraint-row__input input" step="any" value="2">
                                 <span class="constraint-row__var">X <sub>2</sub> +</span>
                             </label>
 
                             <label class="constraint-row__term">
-                               <input type="number" class="constraint-row__input" step="any" value="1">
+                               <input type="number" class="constraint-row__input input" step="any" value="1">
                                 <span class="constraint-row__var">X <sub>3</sub></span>
                             </label>
 
                             <span class="constraint-row__sign">&le;</span>
-                            <input type="number" class="constraint-row__rhs" step="any" value="18">
+                            <input type="number" class="constraint-row__rhs input" step="any" value="18">
 
                             <button class="constraint-row__delete" type="button">
                                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="constraint-row__delete-svg">
