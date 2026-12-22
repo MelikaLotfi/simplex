@@ -51,39 +51,42 @@
                     <h2 class="problem-title">Problem Input</h2>
                 </div>
                 <div class="objective-function">
-                    <div class="objective-func">
-                        <span class="objective-func__index">1</span>
+                    <div class="objective-func problem-input__header">
+                        <span class="objective-func__index index">1</span>
                         <h3 class="objective-func__title">Objective Function</h3>
                     </div>
-                    <div class="objective">
-                        <p class="objective__max"><b>Max Z =</b></p>
+                    <div class="objective-box">
+                        <div class="objective">
+                           <p class="objective__max"><b>Max Z =</b></p>
 
-                        <label class="objective__term">
-                            <input type="number" class="objective__input input" step="any" value="3">
-                            <span class="objective__var">X <sub>1</sub> +</span>
-                        </label>
+                           <label class="objective__term">
+                              <input type="number" class="objective__input input" step="any" value="3">
+                              <span class="objective__var">X <sub>1</sub> +</span>
+                           </label>
 
-                        <label class="objective__term">
-                            <input type="number" class="objective__input input" step="any" value="5">
-                            <span class="objective__var">X <sub>2</sub> +</span>
-                        </label>
+                           <label class="objective__term">
+                              <input type="number" class="objective__input input" step="any" value="5">
+                              <span class="objective__var">X <sub>2</sub> +</span>
+                           </label>
 
-                        <label class="objective__term">
-                            <input type="number" class="objective__input input" step="any" value="2">
-                            <span class="objective__var">X <sub>3</sub></span>
-                        </label>
-
-                        <div class="add-variable">
+                           <label class="objective__term">
+                              <input type="number" class="objective__input input" step="any" value="2">
+                              <span class="objective__var">X <sub>3</sub></span>
+                           </label>
+                        </div>
+                        <div class="add-variable button">
                             <button class="add-variable__btn btn" type="button">+ Add Variable</button>
                         </div>
                     </div>
                 </div>
                 <div class="constraint-box">
-                    <p class="constraint-box__index">2</p>
-                    <h3 class="constraint-box__title">Constraints</h3>
+                    <div class="problem-input__header">
+                        <p class="constraint-box__index index">2</p>
+                        <h3 class="constraint-box__title">Constraints</h3>
+                    </div>
                     <div class="constraints">
                         <div class="constraint-row">
-                            <span class="constraint-row__index">1</span>
+                            <span class="constraint-row__index">1.</span>
 
                             <label class="constraint-row__term">
                                <input type="number" class="constraint-row__input input" step="any" value="1">
@@ -111,7 +114,7 @@
                         </div>
 
                         <div class="constraint-row">
-                            <span class="constraint-row__index">2</span>
+                            <span class="constraint-row__index">2.</span>
 
                             <label class="constraint-row__term">
                                <input type="number" class="constraint-row__input input" step="any" value="0">
@@ -139,7 +142,7 @@
                         </div>
 
                         <div class="constraint-row">
-                            <span class="constraint-row__index">3</span>
+                            <span class="constraint-row__index">3.</span>
 
                             <label class="constraint-row__term">
                                <input type="number" class="constraint-row__input input" step="any" value="3">
@@ -165,9 +168,9 @@
                                 </svg>
                             </button>
                         </div>
-                    </div>
-                    <div class="constraint-box__btn">
-                        <button class="constraint-btn btn" type="button">+ Add Constraint</button>
+                        <div class="constraint-box__btn button">
+                           <button class="constraint-btn btn" type="button">+ Add Constraint</button>
+                        </div>
                     </div>
                 </div>
                 <div class="problem-input__footer row">

@@ -42,16 +42,6 @@ ul {
     outline: none;
 }
 
-.input {
-    border: .3rem solid red;
-    outline: none;
-    width: 8rem;
-    height: 4rem;
-    background-color: rgb(138, 90, 90);
-    text-align: center;
-    border-radius: 1rem;
-}
-
 input[type="number"] {
     appearance: textfield;
 }
@@ -78,6 +68,48 @@ input[type="number"]::-webkit-inner-spin-button {
     display: none;
 }
 
+.input {
+    border: .3rem solid red;
+    outline: none;
+    width: 8rem;
+    height: 4rem;
+    background-color: rgb(138, 90, 90);
+    text-align: center;
+    border-radius: 1rem;
+    font-family: "JetBrains Mono", sans-serif;
+}
+
+.problem-input__header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding-left: .4rem;
+    background-color: var(--body);
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+    min-height: 4rem;
+}
+
+.index {
+    border-radius: 100%;
+    background-color: rgb(167, 127, 127);
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "JetBrains Mono", sans-serif;
+}
+
+.button {
+    background-color: pink;
+    width: 18rem;
+    height: 5rem;
+    border-radius: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
 /*
 
@@ -197,7 +229,7 @@ problem input
 
 
 .problem-input{
-    background-color: var(--app-bg-color);
+    background-color: rgb(209, 119, 137);
     padding: 2rem 3rem;
     border-radius: 2rem;
 }
@@ -230,38 +262,32 @@ objective function
 }
 
 .objective-func {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    padding-left: .4rem;
-    background-color: var(--body);
-    border-top-left-radius: 1rem;
-    border-top-right-radius: 1rem;
-    min-height: 4rem;
+    
 }
 
 .objective-func__index{
-    border-radius: 100%;
-    background-color: rgb(167, 127, 127);
-    width: 2.5rem;
-    height: 2.5rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    
 }
 
 .objective-func__title{
 
 }
 
-.objective{
+.objective-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: .4rem;
     background-color: var(--section-bg-color);
+}
+
+.objective{
     border-radius: 1rem;
     display: flex;
     align-items: center;
     padding-left: .4rem;
     gap: 4rem;
-    min-height: 8rem;
+    height: 8rem;
 
 }
 
@@ -270,7 +296,7 @@ objective function
 }
 
 .objective__term{
-
+    font-family: "JetBrains Mono", sans-serif;
 }
 
 .objective__input{
@@ -281,7 +307,90 @@ objective function
 
 }
 
-.dd-variable__btn{
+/* .add-variable {
+    background-color: pink;
+    width: 18rem;
+    height: 5rem;
+    border-radius: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+
+.add-variable__btn{
+
+}
+
+/* 
+
+constraints
+
+*/
+
+.constraint-box {
+
+}
+
+.onstraint-box__index {
+
+}
+
+.constraint-box__title {
+
+}
+
+.constraints {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2.5rem;
+    padding-left: .4rem;
+    background-color: var(--section-bg-color);
+    height: 28rem;
+}
+
+.constraint-row {
+
+}
+
+.constraint-row__index {
+    margin: 0 3rem 0 1rem;
+    font-family: "JetBrains Mono", sans-serif;
+}
+
+.constraint-row__term {
+    font-family: "JetBrains Mono", sans-serif;
+}
+
+.constraint-row__input {
+
+}
+
+.constraint-row__var {
+
+}
+
+.constraint-row__sign {
+
+}
+
+.constraint-row__rhs {
+
+}
+
+.constraint-row__delete {
+
+}
+
+.constraint-row__delete-svg {
+
+}
+
+.constraint-box__btn {
+    margin-left: 1rem;
+}
+
+.constraint-btn {
 
 }
 
