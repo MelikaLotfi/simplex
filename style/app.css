@@ -88,6 +88,7 @@ input[type="number"]::-webkit-inner-spin-button {
     border-top-left-radius: 1rem;
     border-top-right-radius: 1rem;
     min-height: 4rem;
+    margin-top: 2rem;
 }
 
 .index {
@@ -277,18 +278,18 @@ objective function
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding-right: .4rem;
+    padding: 0 .6rem 0 .6rem;
     background-color: var(--section-bg-color);
+    min-height: 8rem;
+    border-end-end-radius: 1rem;
+    border-end-start-radius: 1rem;
 }
 
 .objective{
     border-radius: 1rem;
     display: flex;
     align-items: center;
-    padding-left: .4rem;
     gap: 4rem;
-    height: 8rem;
-
 }
 
 .objective__max{
@@ -344,13 +345,25 @@ constraints
     flex-direction: column;
     justify-content: center;
     gap: 2.5rem;
-    padding-left: .4rem;
+    padding: 0 .6rem 0 .6rem;
     background-color: var(--section-bg-color);
-    height: 28rem;
+    min-height: 28rem;
+    border-end-end-radius: 1rem;
+    border-end-start-radius: 1rem;
 }
 
 .constraint-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
+.constraint-div {
+
+}
+
+.constraint-row:first-child {
+    margin-top: 2.5rem;
 }
 
 .constraint-row__index {
@@ -378,16 +391,21 @@ constraints
 
 }
 
-.constraint-row__delete {
+.delete-div {
 
+}
+
+.constraint-row__delete {
+    width: 3rem;
+    height: 3rem;
 }
 
 .constraint-row__delete-svg {
-
+    color: red;
 }
 
 .constraint-box__btn {
-    margin-left: 1rem;
+    margin: 0 1rem 2.5rem 1rem;
 }
 
 .constraint-btn {
