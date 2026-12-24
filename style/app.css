@@ -291,6 +291,10 @@ objective function
     align-items: center;
     justify-content: center;
     gap: 2rem;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
 }
 
 .objective__max{
@@ -299,25 +303,26 @@ objective function
 
 .objective__term{
     font-family: "JetBrains Mono", sans-serif;
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+    flex-shrink: 0;
+    gap: .4rem;
 }
 
 .objective__input{
-    
+    flex-shrink: 0;
 }
 
 .objective__var{
-
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 
-/* .add-variable {
-    background-color: pink;
-    width: 18rem;
-    height: 5rem;
-    border-radius: 2rem;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-} */
+.add-variable {
+    margin-left: 1rem;
+}
 
 .add-variable__btn{
 
@@ -345,19 +350,45 @@ constraints
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: center;
+    /* align-items: center; */
     gap: 2.5rem;
     padding: 0 .6rem 0 .6rem;
     background-color: var(--section-bg-color);
     min-height: 28rem;
     border-end-end-radius: 1rem;
     border-end-start-radius: 1rem;
+    overflow-x: auto;
+    max-width: 100%;
+    align-items: stretch;
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    background-clip: padding-box;
+    clip-path: inset(0 round 0 0 1rem 1rem);
 }
+
+/* .constraints::-webkit-scrollbar {
+    height: .6rem;
+}
+
+.constraints::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.constraints::-webkit-scrollbar-thumb {
+    background-color: #b66b75;
+    border-radius: 1rem;
+}
+
+.constraints::-webkit-scrollbar-thumb:hover {
+    background-color: #914653;
+} */
 
 .constraint-row {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: nowrap;
+    min-width: max-content;
 }
 
 .constraint-div {
