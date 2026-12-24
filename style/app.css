@@ -289,7 +289,8 @@ objective function
     border-radius: 1rem;
     display: flex;
     align-items: center;
-    gap: 4rem;
+    justify-content: center;
+    gap: 2rem;
 }
 
 .objective__max{
@@ -344,6 +345,7 @@ constraints
     display: flex;
     flex-direction: column;
     justify-content: center;
+    align-items: center;
     gap: 2.5rem;
     padding: 0 .6rem 0 .6rem;
     background-color: var(--section-bg-color);
@@ -398,6 +400,7 @@ constraints
 .constraint-row__delete {
     width: 3rem;
     height: 3rem;
+    margin: 0 1rem 0 2rem;
 }
 
 .constraint-row__delete-svg {
