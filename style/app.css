@@ -289,16 +289,18 @@ objective function
     border-radius: 1rem;
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
     gap: 2rem;
     flex-wrap: nowrap;
     overflow-x: auto;
     scroll-behavior: smooth;
     scrollbar-width: thin;
+    max-width: 100%;
+    padding: 1rem 0 1rem 0;
 }
 
 .objective__max{
-
+    white-space: nowrap;
 }
 
 .objective__term{
@@ -308,7 +310,7 @@ objective function
     flex-wrap: nowrap;
     white-space: nowrap;
     flex-shrink: 0;
-    gap: .4rem;
+    gap: 1rem;
 }
 
 .objective__input{
