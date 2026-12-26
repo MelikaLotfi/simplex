@@ -311,6 +311,7 @@ objective function
     white-space: nowrap;
     flex-shrink: 0;
     gap: 1rem;
+    position: relative;
 }
 
 .objective__input{
@@ -320,6 +321,21 @@ objective function
 .objective__var{
     white-space: nowrap;
     flex-shrink: 0;
+}
+
+.remove-variable {
+    position: absolute;
+    font-size: 1.4rem;
+    border-radius: 100%;
+    background-color: red;
+    width: 1.5rem;
+    height: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: -0.5rem;
+    right: 3.5rem;
+    color: #fff;
 }
 
 .add-variable {
