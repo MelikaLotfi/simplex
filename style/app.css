@@ -368,11 +368,9 @@ constraints
     display: flex;
     flex-direction: column;
     justify-content: center;
-    /* align-items: center; */
     gap: 2.5rem;
     padding: 0 .6rem 0 .6rem;
     background-color: var(--section-bg-color);
-    min-height: 28rem;
     border-end-end-radius: 1rem;
     border-end-start-radius: 1rem;
     overflow-x: auto;
@@ -435,7 +433,7 @@ constraints
 }
 
 .constraint-row__sign {
-
+    margin: 0 .6rem 0 .6rem;
 }
 
 .constraint-row__rhs {
