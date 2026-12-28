@@ -104,6 +104,17 @@ function createConstraint () {
     constraintCount++;
 
     if (constraintCount <= maxconstraint) {
+        let termHtml = "";
+        for (let i = 1; i <= variableCount; i++) {
+            const plusText = i < variableCount ? " +" : "";
+            termHtml += `
+                <label class="constraint-row__term">
+                    <input type="number" class="constraint-row__input input" step="any" value="1">
+                    <span class="constraint-row__var">X <sub>${i}</sub>${plusText}</span>
+                </label>
+            `;
+        }
+
           constraintBtn.insertAdjacentHTML(
           "beforebegin",
 
@@ -112,15 +123,7 @@ function createConstraint () {
               <div class="constraint-div">
                   <span class="constraint-row__index">${constraintCount}.</span>
 
-                  <label class="constraint-row__term">
-                      <input type="number" class="constraint-row__input input" step="any" value="1">
-                      <span class="constraint-row__var">X <sub>1</sub> +</span>
-                  </label>
-    
-                  <label class="constraint-row__term">
-                      <input type="number" class="constraint-row__input input" step="any" value="1">
-                      <span class="constraint-row__var">X <sub>2</sub></span>
-                  </label>
+                  ${termHtml}
     
                   <span class="constraint-row__sign">&le;</span>
                   <input type="number" class="constraint-row__rhs input" step="any" value="4">
