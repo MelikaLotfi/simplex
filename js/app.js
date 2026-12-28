@@ -2,6 +2,8 @@ const addVariableBtns = document.querySelectorAll(".add-variable__btn, .add-vari
 const objectiveElem = document.querySelector(".objective");
 const constraintDeleteBtn = document.querySelector(".constraint-row__delete");
 const constraintBtn = document.querySelector(".constraint-btn");
+const constraints = document.querySelector(".constraints");
+const constraintRows = document.querySelectorAll(".constraint-row");
 
 let variableCount = 2;
 const maxVariables = 4;
@@ -144,8 +146,17 @@ function createConstraint () {
     }
 }
 
+function constraintDelete (event) {
+   const deleteBtn = event.target.closest(".constraint-row__delete");
+
+   if (!deleteBtn) return;
+
+   event.target.closest(".constraint-row").remove();
+}
+
 addVariableBtns.forEach(function(btn) {
     btn.addEventListener("click", addVariable);
 })
 
 constraintBtn.addEventListener("click", createConstraint);
+constraints.addEventListener("click", constraintDelete);
