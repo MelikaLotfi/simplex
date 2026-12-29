@@ -6,6 +6,10 @@
     .input {
         width: 5rem;
     }
+
+    .problem-input__caption {
+        font-size: 1.6rem;
+    }
 }
 
 @media screen and (max-width: 992px) {
@@ -41,6 +45,15 @@
         width: 4rem;
         height: 4rem;
         border-radius: 1rem;
+    }
+
+    .problem-input__footer {
+        flex-wrap: wrap;
+    }
+
+    .problem-input__button {
+        width: 100%;
+        height: 6rem;
     }
 
 }
@@ -93,6 +106,14 @@
     .head__theme {
         width: 2.4rem;
         height: 2.4rem;
+    }
+
+    .problem-input__caption {
+        display: none;
+    }
+
+    .problem-input__caption-mobile {
+        display: block;
     }
 }
 

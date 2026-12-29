@@ -164,7 +164,6 @@ function constraintDelete (event) {
    constraintCount--;
 
    indexInConstraint();
-   console.log(constraintCount);
 }
 
 addVariableBtns.forEach(function(btn) {
