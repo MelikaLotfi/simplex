@@ -3,7 +3,6 @@ const objectiveElem = document.querySelector(".objective");
 const constraintDeleteBtn = document.querySelector(".constraint-row__delete");
 const constraintBtn = document.querySelector(".constraint-btn");
 const constraints = document.querySelector(".constraints");
-const constraintRows = document.querySelectorAll(".constraint-row");
 
 let variableCount = 2;
 const maxVariables = 4;
@@ -103,9 +102,9 @@ function removeVariable () {
 function createConstraint () {
     const constraintBtn = document.querySelector(".constraint-box__btn");
 
-    constraintCount++;
+    if (constraintCount < maxconstraint) {
+        constraintCount++;
 
-    if (constraintCount <= maxconstraint) {
         let termHtml = "";
         for (let i = 1; i <= variableCount; i++) {
             const plusText = i < variableCount ? " +" : "";
@@ -146,12 +145,26 @@ function createConstraint () {
     }
 }
 
+function indexInConstraint () {
+    const constraintRows = document.querySelectorAll(".constraint-row");
+
+    constraintRows.forEach(function (row, index) {
+        const indexElem = row.querySelector(".constraint-row__index");
+
+        indexElem.textContent = `${index + 1}.`;
+    })
+}
+
 function constraintDelete (event) {
    const deleteBtn = event.target.closest(".constraint-row__delete");
 
    if (!deleteBtn) return;
 
-   event.target.closest(".constraint-row").remove();
+   deleteBtn.closest(".constraint-row").remove();
+   constraintCount--;
+
+   indexInConstraint();
+   console.log(constraintCount);
 }
 
 addVariableBtns.forEach(function(btn) {
