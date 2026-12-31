@@ -531,3 +531,79 @@ constraints
 
 }
 
+/* 
+
+===================
+
+      Tables
+
+===================
+
+*/
+
+
+.solve {
+    
+}
+
+.solve-tables {
+    background-color: rgb(42, 250, 253);
+    margin-top: 4rem;
+    border-radius: 2rem;
+    padding: 2rem 3rem;
+}
+
+.solve-table {
+
+}
+
+.solve__title {
+
+}
+
+.simplex-table {
+    background-color: rgb(105, 105, 222);
+    width: 100%;
+    text-align: center;
+    margin-top: 1rem;
+    border-collapse: collapse;
+}
+
+.simplex__thead {
+
+}
+
+.simplex__table-row {
+
+}
+
+.simplex-th {
+    font-weight: bold;
+    background-color: rgb(163, 163, 255);
+}
+
+.simplex__tbody {
+
+}
+
+.z-row {
+
+}
+
+.simplex-td__first {
+    font-weight: bold;
+    background-color: rgb(163, 163, 255);
+}
+
+.simplex-td {
+    font-family: "JetBrains Mono", sans-serif;
+}
+
+.simplex-th,
+.simplex-td__first,
+.simplex-td {
+    padding: .5rem .5rem;
+    border: .2rem solid black;
+}
+
+
