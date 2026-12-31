@@ -554,7 +554,9 @@ constraints
 }
 
 .solve-table {
-
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
 }
 
 .solve__title {
