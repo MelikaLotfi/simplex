@@ -11,7 +11,7 @@ let constraintCount = 2;
 const maxconstraint = 5;
 
 const simplex = {
-    objective: [40, 50],
+    objectives: [40, 50],
     constraints: [
         {coefficients: [1, 2], rhs: 40},
         {coefficients: [4, 3], rhs: 120},
@@ -175,8 +175,18 @@ function constraintDelete (event) {
 }
 
 function buildTable () {
+    const tableau = [];
     const constraints = simplex.constraints;
-    
+    const objectives = simplex.objectives;
+
+    objectives.forEach(function (objective) {
+        const object = [];
+        const negativeObjective = objective * (-1);
+
+        object.push(negativeObjective);
+        console.log(object);
+
+    })
 
     constraints.forEach(function (constraint, index) {
         const slacks = [];
@@ -188,10 +198,12 @@ function buildTable () {
         slacks[index] = 1;
         const row = [...constraint.coefficients, ...slacks, constraint.rhs];
 
-        console.log(row);
-
+        tableau.push(row);
     })
 
+    
+
+    console.log(tableau);
 }
 
 buildTable ();
