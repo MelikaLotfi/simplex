@@ -10,6 +10,14 @@ const maxVariables = 4;
 let constraintCount = 2;
 const maxconstraint = 5;
 
+const simplex = {
+    objective: [40, 50],
+    constraints: [
+        {coefficients: [1, 2], rhs: 40},
+        {coefficients: [4, 3], rhs: 120},
+    ],
+};
+
 function addVariable () {
     if (variableCount === maxVariables) return;
 
@@ -165,6 +173,28 @@ function constraintDelete (event) {
 
    indexInConstraint();
 }
+
+function buildTable () {
+    const constraints = simplex.constraints;
+    
+
+    constraints.forEach(function (constraint, index) {
+        const slacks = [];
+        
+        constraints.forEach(function (con) {
+            slacks.push(0);
+        })
+
+        slacks[index] = 1;
+        const row = [...constraint.coefficients, ...slacks, constraint.rhs];
+
+        console.log(row);
+
+    })
+
+}
+
+buildTable ();
 
 addVariableBtns.forEach(function(btn) {
     btn.addEventListener("click", addVariable);
